@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buildnest — Premium Architect, Interior & Construction Solutions</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Buildnest is Nagpur's premier turnkey provider for contemporary architecture, luxury interior design, and precision construction solutions. Owned by Rohan Shahoo.">
+    <meta name="keywords" content="Architect, Interior Design, Construction, Turnkey Solutions, Nagpur, Buildnest, Rohan Shahoo, Luxury Homes">
+    <meta name="author" content="Buildnest">
+    
+    <!-- Google Fonts Import (Montserrat & Jost as specified in Brand Guidelines, plus extended weights & italics) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,300;1,400;1,500;1,600;1,900&family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,300;1,400;1,700&family=Nunito+Sans:ital,wght@0,300;0,400;0,600;0,700;0,800;0,900;1,300;1,400;1,700&display=swap" rel="stylesheet">
+    
+    <!-- Core Style Sheets -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HEADER / NAVIGATION -->
+    <header class="header" id="homeHeader">
+        <div class="container header-container">
+            <a href="#hero" class="logo-link">
+                <img src="logo.png" alt="Buildnest Logo" class="logo-img">
+                <div class="brand-text">BUILD<span>NEST</span></div>
+            </a>
+            
+            <nav class="nav" id="nav" role="navigation">
+                <a href="#hero" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">Philosophy</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#portfolio" class="nav-link">Portfolio</a>
+                <a href="#process" class="nav-link">Process</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+            
+            <div class="controls-group">
+                <!-- Premium Sliding Theme Toggle -->
+                <div class="premium-toggle-wrapper">
+                    <button class="theme-toggle" id="themeToggle" aria-label="Toggle Dark/Light Mode">
+                        <span class="toggle-slider">
+                            <span class="toggle-icon-sun">☀️</span>
+                            <span class="toggle-icon-moon">🌙</span>
+                        </span>
+                    </button>
+                </div>
+                
+                <a href="#contact" class="btn btn-secondary" style="padding: 10px 20px; font-size: 0.7rem;">Inquire</a>
+                
+                <!-- Mobile Navigation Toggle -->
+                <button class="mobile-nav-toggle" id="mobileNavToggle" aria-label="Toggle Navigation Menu" aria-expanded="false">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="3" y1="12" x2="21" y2="12"></line>
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <line x1="3" y1="18" x2="21" y2="18"></line>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="hero">
+        <div class="hero-video-wrapper">
+            <video autoplay loop muted playsinline class="hero-video" poster="hero_bg.jpg">
+                <source src="17170560-hd_1920_1080_30fps.mp4" type="video/mp4">
+            </video>
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <span class="hero-tagline">Bespoke Architectural Engineering by <span class="highlight-owner">Rohan Shahoo</span></span>
+            <h1 class="hero-title">BUILD<strong>NEST</strong><br>Timeless Architectural Spaces</h1>
+            <p class="hero-desc">Nagpur's elite architecture, interior design, and turnkey construction house. We craft contemporary spaces with absolute geometric precision, structural longevity, and uncompromising luxury.</p>
+            <div class="hero-cta">
+                <a href="#contact" class="btn btn-primary">Start Your Project</a>
+                <a href="#portfolio" class="btn btn-secondary" style="color: #FFFFFF; border-color: rgba(255,255,255,0.4);">View Showcase</a>
+            </div>
+        </div>
+        
+        <!-- Turnkey Floating Badge -->
+        <div class="hero-glass-badge">
+            <div class="hero-glass-badge-num">100%</div>
+            <div class="hero-glass-badge-text">Turnkey Execution<br>Design to Handover</div>
+        </div>
+        
+        <!-- Scroll Down indicator -->
+        <div class="scroll-down" onclick="document.getElementById('about').scrollIntoView({behavior: 'smooth'})">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- ABOUT & PHILOSOPHY SECTION -->
+    <section class="about section-padding animate-on-scroll" id="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Our Philosophy</span>
+                <h2 class="section-title">Design, Build, <strong>Endure</strong></h2>
+                <div class="section-line"></div>
+            </div>
+            
+            <div class="grid-2 about-intro-grid">
+                <div class="about-text">
+                    <p class="about-highlight">"To design and build timeless architectural spaces that combine functionality, innovation, craftsmanship, and premium quality."</p>
+                    <p>Buildnest provides complete turnkey architectural design, contemporary interior planning, and premium construction under a unified banner. Founded in Nagpur, we bring meticulous attention to material grains, daylight play, and geometric balance to custom villa projects and luxury developments.</p>
+                </div>
+                <div>
+                    <ul class="about-highlights-list">
+                        <li>Mathematical accuracy in design & planning</li>
+                        <li>turnkey convenience with zero project management overhead</li>
+                        <li>Uncompromising compliance with structural codes</li>
+                        <li>High-quality materials & premium finishing specifications</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- Values Grid -->
+            <div class="values-grid">
+                <!-- Quality -->
+                <div class="value-card animate-on-scroll delay-100">
+                    <div class="value-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <polygon points="12 2 22 8.5 12 15 2 8.5 12 2"></polygon>
+                            <line x1="2" y1="15.5" x2="12" y2="22"></line>
+                            <line x1="22" y1="15.5" x2="12" y2="22"></line>
+                        </svg>
+                    </div>
+                    <h3>Quality</h3>
+                    <p>Uncompromising standards in every detail, utilizing certified premium materials that stand the test of time.</p>
+                </div>
+                <!-- Precision -->
+                <div class="value-card animate-on-scroll delay-200">
+                    <div class="value-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <line x1="12" y1="2" x2="12" y2="22"></line>
+                            <line x1="2" y1="12" x2="22" y2="12"></line>
+                            <circle cx="12" cy="12" r="3"></circle>
+                        </svg>
+                    </div>
+                    <h3>Precision</h3>
+                    <p>Rigorous structural grids and mathematical accuracy in planning, detailing, and architectural engineering.</p>
+                </div>
+                <!-- Innovation -->
+                <div class="value-card animate-on-scroll delay-300">
+                    <div class="value-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                            <polyline points="2 17 12 22 22 17"></polyline>
+                            <polyline points="2 12 12 17 22 12"></polyline>
+                        </svg>
+                    </div>
+                    <h3>Innovation</h3>
+                    <p>Integrating modern structural systems, smart home automation, and contemporary concrete technologies.</p>
+                </div>
+                <!-- Craftsmanship -->
+                <div class="value-card animate-on-scroll delay-400">
+                    <div class="value-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 20h9"></path>
+                            <path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path>
+                        </svg>
+                    </div>
+                    <h3>Craftsmanship</h3>
+                    <p>Dedicated execution, high-quality stonemasonry, custom bronze detailing, and refined textured plaster finishes.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CORE SERVICES SECTION -->
+    <section class="services section-padding animate-on-scroll" id="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">What We Do</span>
+                <h2 class="section-title">Comprehensive <strong>Turnkey</strong> Solutions</h2>
+                <div class="section-line"></div>
+            </div>
+            
+            <div class="grid-3">
+                <!-- Architecture -->
+                <div class="service-card animate-on-scroll delay-100">
+                    <div class="service-img-wrapper">
+                        <img src="portfolio_villa.jpg" alt="Buildnest Architecture Villa" class="service-img">
+                        <div class="service-icon-floating">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M3 14h18M3 18h18M3 10h18M3 6h18M12 2v20"></path>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="service-content">
+                        <h3 class="service-title">01 / Architecture</h3>
+                        <p class="service-desc">Comprehensive layout planning, architectural elevations, structural engineering, and spatial design. We focus on clean geometric lines, ventilation, and optimization of natural lighting.</p>
+                        <ul class="service-specs">
+                            <li>Primary Typeface: <span>Montserrat (Bold)</span></li>
+                            <li>Zoning Compliance: <span>Nagpur NIT & NMC</span></li>
+                            <li>Design Grid: <span>Modular Architectural</span></li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- Interior Design -->
+                <div class="service-card animate-on-scroll delay-200">
+                    <div class="service-img-wrapper">
+                        <img src="portfolio_interior.jpg" alt="Buildnest Interior Minimalist" class="service-img">
+                        <div class="service-icon-floating">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="3" y="3" width="18" height="18" rx="2"></rect>
+                                <line x1="9" y1="3" x2="9" y2="21"></line>
+                                <line x1="15" y1="3" x2="15" y2="21"></line>
+                                <line x1="3" y1="9" x2="21" y2="9"></line>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="service-content">
+                        <h3 class="service-title">02 / Interior Design</h3>
+                        <p class="service-desc">Bespoke luxury interior planning. We curate warm neutral tones, premium bronze fixtures, raw wood details, and custom plaster finishes to build elegant, clutter-free spaces.</p>
+                        <ul class="service-specs">
+                            <li>Accent Hue: <span>Rich Bronze (#A66B3D)</span></li>
+                            <li>Materials: <span>Wood, Plaster, Concrete</span></li>
+                            <li>Curation: <span>Bespoke / Minimalist</span></li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- Construction -->
+                <div class="service-card animate-on-scroll delay-300">
+                    <div class="service-img-wrapper">
+                        <img src="portfolio_construction.jpg" alt="Buildnest Construction Site" class="service-img">
+                        <div class="service-icon-floating">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M2 18h20a1 1 0 0 0 1-1v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2a1 1 0 0 0 1 1z"></path>
+                                <path d="M5 11V7a7 7 0 0 1 14 0v4"></path>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="service-content">
+                        <h3 class="service-title">03 / Construction</h3>
+                        <p class="service-desc">Turnkey construction execution. We handle structural foundation casting, masonry, waterproofing, fabrication, and finishing. Absolute compliance with strict engineering codes.</p>
+                        <ul class="service-specs">
+                            <li>Safety Spec: <span>Grade-A Cast Vinyl Wrap</span></li>
+                            <li>Compliance: <span>IS Code 456 Standards</span></li>
+                            <li>Fabrication: <span>Turnkey Procurement</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PORTFOLIO SHOWCASE SECTION -->
+    <section class="portfolio section-padding animate-on-scroll" id="portfolio">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Selected Works</span>
+                <h2 class="section-title">The Buildnest <strong>Portfolio</strong></h2>
+                <div class="section-line"></div>
+            </div>
+            
+            <!-- Filter buttons -->
+            <div class="portfolio-filter">
+                <button class="filter-btn active" data-filter="all">Show All</button>
+                <button class="filter-btn" data-filter="architecture">Architecture</button>
+                <button class="filter-btn" data-filter="interior">Interiors</button>
+                <button class="filter-btn" data-filter="construction">Construction</button>
+            </div>
+            
+            <!-- Portfolio grid -->
+            <div class="portfolio-grid">
+                <!-- Project 1: Villa -->
+                <div class="portfolio-item animate-on-scroll delay-100" data-category="architecture">
+                    <img src="portfolio_villa.jpg" alt="Contemporary Concrete Villa" class="portfolio-item-img">
+                    <div class="portfolio-overlay">
+                        <span class="portfolio-tag">Architecture</span>
+                        <h3 class="portfolio-item-title">Contemporary Concrete Villa</h3>
+                        <p class="portfolio-item-desc">A premium residential villa in Nagpur showcasing brutalist concrete shapes, warm bronze window liners, and wide open geometric spans.</p>
+                        <a href="#contact" class="portfolio-link-btn">Request Details</a>
+                    </div>
+                </div>
+                
+                <!-- Project 2: Living Room -->
+                <div class="portfolio-item animate-on-scroll delay-200" data-category="interior">
+                    <img src="portfolio_interior.jpg" alt="Minimalist Living Space" class="portfolio-item-img">
+                    <div class="portfolio-overlay">
+                        <span class="portfolio-tag">Interior</span>
+                        <h3 class="portfolio-item-title">Minimalist Living Space</h3>
+                        <p class="portfolio-item-desc">An elegant residential salon utilizing raw walnut panels, textured lime plaster walls, desaturated slate textiles, and integrated lighting.</p>
+                        <a href="#contact" class="portfolio-link-btn">Request Details</a>
+                    </div>
+                </div>
+                
+                <!-- Project 3: Concrete structural grid -->
+                <div class="portfolio-item animate-on-scroll delay-300" data-category="construction">
+                    <img src="portfolio_construction.jpg" alt="Structural Grid Execution" class="portfolio-item-img">
+                    <div class="portfolio-overlay">
+                        <span class="portfolio-tag">Construction</span>
+                        <h3 class="portfolio-item-title">Structural Grid Execution</h3>
+                        <p class="portfolio-item-desc">Precision structural framework showing reinforced column alignment, high-strength concrete pours, and structural integrity.</p>
+                        <a href="#contact" class="portfolio-link-btn">Request Details</a>
+                    </div>
+                </div>
+                
+                <!-- Project 4: Commercial Facade -->
+                <div class="portfolio-item animate-on-scroll delay-100" data-category="architecture">
+                    <img src="portfolio_commercial.jpg" alt="Commercial Glass Facade" class="portfolio-item-img">
+                    <div class="portfolio-overlay">
+                        <span class="portfolio-tag">Architecture</span>
+                        <h3 class="portfolio-item-title">Commercial Glass Facade</h3>
+                        <p class="portfolio-item-desc">A state-of-the-art office pavilion featuring structural steel framing, high-performance insulated glazing, and clean geometric profiles.</p>
+                        <a href="#contact" class="portfolio-link-btn">Request Details</a>
+                    </div>
+                </div>
+                
+                <!-- Project 5: Bespoke Kitchen -->
+                <div class="portfolio-item animate-on-scroll delay-200" data-category="interior">
+                    <img src="portfolio_kitchen.jpg" alt="Bespoke Bronze Kitchen" class="portfolio-item-img">
+                    <div class="portfolio-overlay">
+                        <span class="portfolio-tag">Interior</span>
+                        <h3 class="portfolio-item-title">Bespoke Bronze Kitchen</h3>
+                        <p class="portfolio-item-desc">High-end kitchen space showcasing solid marble worktops, integrated lighting, walnut storage details, and custom hand-brushed bronze accents.</p>
+                        <a href="#contact" class="portfolio-link-btn">Request Details</a>
+                    </div>
+                </div>
+                
+                <!-- Project 6: High-Rise Structural Steel -->
+                <div class="portfolio-item animate-on-scroll delay-300" data-category="construction">
+                    <img src="portfolio_highrise.jpg" alt="High-Rise Steel Grid" class="portfolio-item-img">
+                    <div class="portfolio-overlay">
+                        <span class="portfolio-tag">Construction</span>
+                        <h3 class="portfolio-item-title">High-Rise Steel Grid</h3>
+                        <p class="portfolio-item-desc">High-altitude steel structural engineering, showing heavy load-bearing column framework and safety vinyl compliance wraps.</p>
+                        <a href="#contact" class="portfolio-link-btn">Request Details</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROCESS TIMELINE SECTION -->
+    <section class="process section-padding animate-on-scroll" id="process">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">How We Work</span>
+                <h2 class="section-title">Our Turnkey <strong>Process</strong></h2>
+                <div class="section-line"></div>
+            </div>
+            
+            <div class="process-grid">
+                <!-- Step 1 -->
+                <div class="process-card">
+                    <div class="process-number">01</div>
+                    <span class="process-step">Phase 01</span>
+                    <h3 class="process-title">Consultation & Vision</h3>
+                    <p class="process-desc">Initial consultation with <span class="highlight-owner">Rohan Shahoo</span> or our senior architect to map your spatial needs, Nagpur site dimensions, design preferences, and budget.</p>
+                </div>
+                
+                <!-- Step 2 -->
+                <div class="process-card">
+                    <div class="process-number">02</div>
+                    <span class="process-step">Phase 02</span>
+                    <h3 class="process-title">Architectural Design</h3>
+                    <p class="process-desc">Drafting modular floor plans, structural layouts, and realistic 3D exterior renderings. We iterate together on details until the blueprint matches your vision perfectly.</p>
+                </div>
+                
+                <!-- Step 3 -->
+                <div class="process-card">
+                    <div class="process-number">03</div>
+                    <span class="process-step">Phase 03</span>
+                    <h3 class="process-title">Turnkey Construction</h3>
+                    <p class="process-desc">We manage the full process on-site. Raw materials procurement, structural excavation, RCC casting, brickwork masonry, custom fabrication, and premium plastering.</p>
+                </div>
+                
+                <!-- Step 4 -->
+                <div class="process-card">
+                    <div class="process-number">04</div>
+                    <span class="process-step">Phase 04</span>
+                    <h3 class="process-title">Interior & Handover</h3>
+                    <p class="process-desc">Laying down premium flooring, custom carpentry, bronze hardware, lighting fixtures, and paint coats. We perform structural audits and handover the keys to your new home.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT & CONSULTATION SECTION -->
+    <section class="contact section-padding animate-on-scroll" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Connect</span>
+                <h2 class="section-title">Schedule A <strong>Consultation</strong></h2>
+                <div class="section-line"></div>
+            </div>
+            
+            <div class="contact-layout">
+                <div class="contact-info">
+                    <div>
+                        <h3 style="font-size: 1.5rem; font-weight: 300; margin-bottom: 20px;">Buildnest <strong>HQ</strong></h3>
+                        <p style="font-size: 0.95rem; line-height: 1.6; max-width: 400px;">Have a plot in Nagpur or looking to construct a luxury villa? Contact us for premium turnkey planning, architectural modeling, and building execution.</p>
+                    </div>
+                    
+                    <div class="contact-details">
+                        <!-- Location -->
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                    <circle cx="12" cy="10" r="3"></circle>
+                                </svg>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Headquarters</h4>
+                                <p>Nagpur, Maharashtra, India</p>
+                            </div>
+                        </div>
+                        
+                        <!-- Email -->
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <rect x="3" y="4" width="18" height="16" rx="2"></rect>
+                                    <path d="M21 8l-9 6-9-6"></path>
+                                </svg>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Email Inquiries</h4>
+                                <p><a href="mailto:info@buildnestnagpur.com">info@buildnestnagpur.com</a></p>
+                            </div>
+                        </div>
+                        
+                        <!-- Website -->
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <line x1="2" y1="12" x2="22" y2="12"></line>
+                                    <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                                </svg>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Official Web</h4>
+                                <p><a href="https://buildnestnagpur.com" target="_blank">buildnestnagpur.com</a></p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-person-badge">
+                        <div class="contact-avatar">RS</div>
+                        <div class="contact-meta">
+                            <h5 class="highlight-owner">Rohan Shahoo</h5>
+                            <p>Brand Owner & Director</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Contact Form -->
+                <div class="contact-form-wrapper">
+                    <form id="contactForm" class="contact-form" novalidate>
+                        <div class="form-group">
+                            <label for="name" class="form-label">Full Name</label>
+                            <input type="text" id="name" class="form-control" placeholder="Enter your name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email" class="form-label">Email Address</label>
+                            <input type="email" id="email" class="form-control" placeholder="name@domain.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="service" class="form-label">Requested Solution</label>
+                            <select id="service" class="form-control">
+                                <option value="turnkey">Full Turnkey Execution (Architecture + Build)</option>
+                                <option value="architecture">Architectural Planning & Engineering Only</option>
+                                <option value="interior">Luxury Interior Design & Styling</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message" class="form-label">Project Details</label>
+                            <textarea id="message" class="form-control" placeholder="Describe your site details, plot dimensions, and vision..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">Submit Consultation Request</button>
+                        
+                        <div id="formFeedback" class="form-feedback"></div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col footer-about">
+                    <h3 style="letter-spacing: 3px; font-weight: 700; color: #FFFFFF;">BUILDNEST</h3>
+                    <p>Buildnest delivers bespoke architectural styling, structural engineering, and turnkey luxury construction. We build premium projects that stand for generations.</p>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="#hero">Home</a></li>
+                        <li><a href="#about">Philosophy</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#portfolio">Our Portfolio</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Brand Guide</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Deep Teal (#0F5C69)</a></li>
+                        <li><a href="#">Deep Plum (#4A365A)</a></li>
+                        <li><a href="#">Rich Bronze (#A66B3D)</a></li>
+                        <li><a href="#">Soft Ivory (#FCFBF9)</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col footer-newsletter">
+                    <h3>Newsletter</h3>
+                    <p>Subscribe to our exclusive architectural digest for design trends and Nagpur project updates.</p>
+                    <form class="newsletter-form">
+                        <input type="email" class="newsletter-input" placeholder="Your Email Address" required>
+                        <button type="submit" class="btn btn-accent newsletter-btn">Join</button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Buildnest. All rights reserved. Registered owner: <span class="highlight-owner">Rohan Shahoo</span>.</p>
+                <div class="footer-socials">
+                    <a href="#" aria-label="Facebook">
+                        <svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24"><path d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v3.385z"/></svg>
+                    </a>
+                    <a href="#" aria-label="Instagram">
+                        <svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+                    </a>
+                    <a href="#" aria-label="LinkedIn">
+                        <svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.779-1.75-1.75s.784-1.75 1.75-1.75 1.75.779 1.75 1.75-.784 1.75-1.75 1.75zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Interactivity Script -->
+    <script src="app.js"></script>
+<div class="newsletter-modal" id="newsletterModal"><div class="newsletter-modal-content"><div class="newsletter-check">✓</div><p>Your email has been successfully subscribed!</p><button id="closeNewsletterModal">Done</button></div></div></body>
+</html>
